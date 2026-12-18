@@ -38,7 +38,7 @@ The process included:
 - Duplicate identification and removal.
 - Mapping linked reverse auctions to their parent bids.
 - Shortlisting relevant procurement records.
-- Reviewing technical specifications for detection range, jamming range, simultaneous-target capacity and swarm-related requirements.
+- Reviewing technical specifications for detection range, jamming range, simultaneous-target capacity and swarm-related requirements
 
 The analysis produced 48 unique procurement project keys and a detailed review of 15 C-UAS technical-document entries.
 
